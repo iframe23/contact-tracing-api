@@ -1,0 +1,75 @@
+# CodeIgniter specific files
+*/config/development
+*/logs/log-*.php
+!*/logs/index.html
+*/cache/*
+!*/cache/index.html
+!*/cache/.htaccess
+
+# Environment files
+.env
+.env.local
+
+# Logs
+application/logs/*
+!application/logs/index.html
+
+# Cache
+application/cache/*
+!application/cache/index.html
+!application/cache/.htaccess
+
+# Uploaded files and images
+images/birth_certs/*
+images/form_138s/*
+images/good_morals/*
+images/profile_pics/*
+images/transferred_TORs/*
+images/valid_ids/*
+!images/*/.gitkeep
+
+# Composer
+vendor/
+composer.lock
+
+# IDE files
+.idea/
+.vscode/
+/nbproject/
+*.swp
+*.swo
+*~
+.DS_Store
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Database files
+*.sql
+*.sqlite
+*.db
+
+# PHP specific
+*.log
+
+# User guide source
+user_guide_src/build/*
+user_guide_src/cilexer/build/*
+user_guide_src/cilexer/dist/*
+user_guide_src/cilexer/pycilexer.egg-info/*
+
+# Test files
+/tests/tests/
+/tests/results/
